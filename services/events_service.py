@@ -38,5 +38,5 @@ async def search_and_extract(speaker_name: str) -> dict:
     # sort by date if available
     events_sorted = sorted(deduped, key=lambda x: x.get("date") or "")
 
-    return {"events": events_sorted, "meta": {"found": len(events_sorted)}}
-    #Sort (date) → return dict { "events": [...], "meta": {...} } to events_controller
+    return {"events": events_sorted}
+    #Sort (date) → return dict { "events": [...] } to events_controller
